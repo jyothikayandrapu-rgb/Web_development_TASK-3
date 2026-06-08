@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard & Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Weather Dashboard & Quiz App</h1>
+</header>
+
+<!-- Weather Section -->
+<section class="weather-container">
+    <h2>Live Weather</h2>
+
+    <div class="search-box">
+        <input type="text" id="city" placeholder="Enter City Name">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weatherResult" class="weather-card"></div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz-container">
+    <h2>JavaScript Quiz</h2>
+
+    <div id="quiz">
+        <h3 id="question"></h3>
+
+        <div id="answers"></div>
+
+        <button id="nextBtn">Next Question</button>
+    </div>
+
+    <h3 id="score"></h3>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
